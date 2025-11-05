@@ -1,0 +1,23 @@
+{
+  "sample_image_1.jpg": {
+    "filename": "sample_image_1.jpg",
+    "description": "A beautiful sunset over the ocean",
+    "tags": ["sunset", "ocean", "nature", "landscape"],
+    "category": "landscape",
+    "date_taken": "2024-01-15"
+  },
+  "sample_image_2.jpg": {
+    "filename": "sample_image_2.jpg",
+    "description": "Modern architecture building with glass facade",
+    "tags": ["architecture", "modern", "building", "urban"],
+    "category": "architecture",
+    "date_taken": "2024-02-20"
+  },
+  "sample_image_3.png": {
+    "filename": "sample_image_3.png",
+    "description": "Red sports car on mountain road",
+    "tags": ["car", "sports", "vehicle", "mountain"],
+    "category": "automotive",
+    "date_taken": "2024-03-10"
+  }
+}
